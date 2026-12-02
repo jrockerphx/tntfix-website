@@ -1630,3 +1630,85 @@ a:not(.btn):not(.logo):not(.service-tile):not(.service-category):not(.why-choose
         text-align: left;
     }
 }
+
+
+/* ===== Tappable tile call-to-action (Dec 2026) =====
+   Every linked service tile gets a visible button bar so it reads as tappable on phones
+   (no hover on touch screens). Info cards (.why-choose-card) are left alone on purpose.
+   Override the label per tile with data-cta="...". */
+a.service-tile:not(.why-choose-card)::after {
+    content: "View details & book \2192";
+    display: block;
+    margin-top: 1.25rem;
+    padding: 0.75rem 1rem;
+    text-align: center;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.02em;
+    color: #060830;
+    background: #0ab3fa;
+    border-radius: 6px;
+    transition: background-color 0.25s ease;
+}
+/* Stack tile contents so the button bar sits at the bottom of every tile in a row */
+a.service-tile:not(.why-choose-card) {
+    display: flex;
+    flex-direction: column;
+}
+a.service-tile:not(.why-choose-card) > img {
+    align-self: center;
+}
+a.service-tile:not(.why-choose-card) > :last-child {
+    margin-bottom: 1.25rem;
+}
+a.service-tile:not(.why-choose-card)::after {
+    margin-top: auto;
+}
+a.service-tile[data-cta]:not(.why-choose-card)::after {
+    content: attr(data-cta);
+}
+a.service-tile:not(.why-choose-card):hover::after {
+    background: #3cc4fb;
+}
+a.service-tile:not(.why-choose-card):active {
+    transform: scale(0.98);
+}
+
+/* One-line instruction above a page's service tiles */
+.tiles-hint {
+    text-align: center;
+    color: #a8c4d4;
+    font-size: 1.05rem;
+    margin: -1.25rem 0 1.5rem;
+}
+
+/* Home hero: category quick-nav buttons */
+.hero .category-quicknav {
+    margin: 0 0 1.5rem;
+}
+.hero .category-quicknav .quicknav-label {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #a8c4d4;
+    margin: 0 0 0.6rem;
+}
+.category-quicknav-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+.category-quicknav .btn.quicknav-btn,
+.category-quicknav .btn.quicknav-btn:hover {
+    background: #0ab3fa !important;
+    color: #060830 !important;
+    border-color: #0ab3fa !important;
+    font-weight: 700;
+}
+@media (max-width: 968px) {
+    .category-quicknav-buttons { justify-content: center; }
+    .hero .category-quicknav .quicknav-label { text-align: center; }
+}
+@media (max-width: 480px) {
+    .category-quicknav-buttons { flex-direction: column; align-items: stretch; }
+    .category-quicknav .btn.quicknav-btn { text-align: center; }
+}

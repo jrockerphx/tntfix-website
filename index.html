@@ -93,9 +93,17 @@
 <div class="hero-content">
 <h1>TNT Fix</h1>
 <p>Your Neighborhood Experts for Home Repairs, Smart Home Upgrades and Maintenance, and HVAC Maintenance, serving Phoenix Metro, Coolidge, and Casa Grande.</p>
+<div class="category-quicknav">
+<p class="quicknav-label">What do you need help with?</p>
+<div class="category-quicknav-buttons">
+<a class="btn quicknav-btn" href="smart-home.html" onclick="createExplosion(event)"><div class="flash"></div>Smart Home &#8594;</a>
+<a class="btn quicknav-btn" href="hvac.html" onclick="createExplosion(event)"><div class="flash"></div>HVAC &amp; A/C &#8594;</a>
+<a class="btn quicknav-btn" href="home-repair.html" onclick="createExplosion(event)"><div class="flash"></div>Home Repair &#8594;</a>
+</div>
+</div>
 <div class="hero-cta">
 <a class="btn" href="ask.html" onclick="createExplosion(event)"><div class="flash"></div>Send a Question</a>
-<a class="btn" href="https://book.tntfix.com/index.php/?service=69" onclick="createExplosion(event)"><div class="flash"></div>Book a Consultation Call</a>
+<a class="btn" href="https://book.tntfix.com/index.php/?provider=24&amp;service=69" onclick="createExplosion(event)"><div class="flash"></div>Book a Consultation Call</a>
 <a class="bbb-hero-seal" href="https://www.bbb.org/us/az/phoenix/profile/home-repair/tnt-fix-smart-home-climate-solutions-1126-1000166980/#sealclick" target="_blank" rel="nofollow noopener" aria-label="TNT Fix BBB Accredited Business A+ Rating">
 <img src="images/Accredited_Business_Seal_Rating_RGB_Built_In_TM.png" alt="TNT Fix BBB Accredited Business A+ Rating" class="bbb-hero-seal-img">
 </a>
@@ -105,6 +113,50 @@
 </section>
 <!-- Main Content -->
 <div class="container">
+
+<hr/>
+<!-- Emergency Service CTA -->
+<div style="margin-bottom: 1.5rem;">
+<a class="btn" href="emergency-after-hours.html" onclick="createExplosion(event)"><div class="flash"></div>🚨 Need Emergency or After-Hours Service?</a>
+</div>
+<!-- Services Grid -->
+<h2 style="text-align: center; margin-bottom: 2rem;">Our Services</h2>
+<p class="tiles-hint">Tap a category to see every service with its price and online booking.</p>
+<div class="tiles-grid" id="services">
+<!-- Smart Home Installation -->
+<a class="service-tile" href="smart-home.html" data-cta="See services &amp; prices &#8594;" onclick="createExplosion(event)">
+<div class="flash"></div>
+<img alt="Smart Home Installation" class="category-image" src="images/Handyman-Jon-Smarthome.png"/>
+<h2>Smart Home Installation</h2>
+<p>
+            Making your home "smart" should be simple—but it often isn’t.
+            We’ll design and install a smart home system that actually works together
+            so you can enjoy the convenience, comfort, and security of your smart home right away.
+        </p>
+</a>
+<!-- HVAC Maintenance -->
+<a class="service-tile" href="hvac.html" data-cta="See services &amp; prices &#8594;" onclick="createExplosion(event)">
+<div class="flash"></div>
+<img alt="HVAC Maintenance" class="category-image" src="images/Handyman-Terell-HVAC.png"/>
+<h2>HVAC Maintenance &amp; Repair</h2>
+<p>
+            Keep comfy year-round with proper HVAC inspections, tune-ups, and repairs.
+            We’ll help you prevent breakdowns, extend the life of your system, and resolve
+            common issues with your existing A/C system to keep you cooling.
+        </p>
+</a>
+<!-- Home Repair Services -->
+<a class="service-tile" href="home-repair.html" data-cta="See services &amp; prices &#8594;" onclick="createExplosion(event)">
+<div class="flash"></div>
+<img alt="Home Repair Services" class="category-image" src="images/handyman-tool.png"/>
+<h2>Home Repair Services</h2>
+<p>
+            From small plumbing and electrical to drywall, doors, and more—
+            we handle the everyday fixes and upgrades that keep your home in top shape.
+        </p>
+</a>
+</div>
+<hr/>
 <!-- NEW: Why Choose TNT Fix (added, does not modify existing sections) -->
 <section class="why-choose-section">
 <h2>Why Homeowners Choose TNT Fix</h2>
@@ -143,47 +195,6 @@
 </div>
 
 </section>
-<hr/>
-<!-- Emergency Service CTA -->
-<div style="margin-bottom: 1.5rem;">
-<a class="btn" href="emergency-after-hours.html" onclick="createExplosion(event)"><div class="flash"></div>🚨 Need Emergency or After-Hours Service?</a>
-</div>
-<!-- Services Grid -->
-<div class="tiles-grid" id="services">
-<!-- Smart Home Installation -->
-<a class="service-tile" href="smart-home.html" onclick="createExplosion(event)">
-<div class="flash"></div>
-<img alt="Smart Home Installation" class="category-image" src="images/Handyman-Jon-Smarthome.png"/>
-<h2>Smart Home Installation</h2>
-<p>
-            Making your home "smart" should be simple—but it often isn’t.
-            We’ll design and install a smart home system that actually works together
-            so you can enjoy the convenience, comfort, and security of your smart home right away.
-        </p>
-</a>
-<!-- HVAC Maintenance -->
-<a class="service-tile" href="hvac.html" onclick="createExplosion(event)">
-<div class="flash"></div>
-<img alt="HVAC Maintenance" class="category-image" src="images/Handyman-Terell-HVAC.png"/>
-<h2>HVAC Maintenance &amp; Repair</h2>
-<p>
-            Keep comfy year-round with proper HVAC inspections, tune-ups, and repairs.
-            We’ll help you prevent breakdowns, extend the life of your system, and resolve
-            common issues with your existing A/C system to keep you cooling.
-        </p>
-</a>
-<!-- Home Repair Services -->
-<a class="service-tile" href="home-repair.html" onclick="createExplosion(event)">
-<div class="flash"></div>
-<img alt="Home Repair Services" class="category-image" src="images/handyman-tool.png"/>
-<h2>Home Repair Services</h2>
-<p>
-            From small plumbing and electrical to drywall, doors, and more—
-            we handle the everyday fixes and upgrades that keep your home in top shape.
-        </p>
-</a>
-</div>
-<hr/>
 <!-- Call to Action -->
 <section class="cta-section">
 <img alt="TNT Explosion" class="cta-image" src="images/tnt-bomb.png"/>
