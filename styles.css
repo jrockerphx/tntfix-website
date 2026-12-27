@@ -1,4 +1,4 @@
-/* TNT Fix - Brand Color Scheme (Black / Silver / Blue-Steel) */
+/* TNTFix - Brand Color Scheme (Black / Silver / Blue-Steel) */
 
 /* === Custom Fonts === */
 @font-face {
@@ -816,7 +816,7 @@ footer p {
 }
 
 /* ---------------------------------------
-   NEW: Homepage "Why Choose TNT Fix" styles
+   NEW: Homepage "Why Choose TNTFix" styles
    (added only; no global changes)
 ---------------------------------------- */
 .why-choose-section {
@@ -876,7 +876,7 @@ footer p {
     transform: translateY(-5px);
 }
 
-/* === TNT Fix Theme Overrides (Google Sites palette + solid header + wide-screen cover) ===
+/* === TNTFix Theme Overrides (Google Sites palette + solid header + wide-screen cover) ===
    Appended to the end of the stylesheet so it overrides earlier rules without deleting content.
 */
 :root{

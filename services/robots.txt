@@ -1,5 +1,5 @@
 # robots.txt for tntfix.com
-# TNT Fix - Smart Home & Climate Solutions
+# TNTFix - Smart Home & Climate Solutions
 # Phoenix Metro, Coolidge, Casa Grande, Arizona
 
 User-agent: *
